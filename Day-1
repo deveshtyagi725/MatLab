@@ -1,0 +1,155 @@
+clc - it is used to clear all the command line history 
+clear - it is used to clear the workspace history 
+figure - it is used to open figure section
+close all - it is used to close the functionaltiy like figure
+#some mwthods are there 
+1. zeros(M,N) M*N matrix of zeroes x = zeros(1,3)
+                                  x = 
+                                      0  0  0 
+2. one(M,N) M*N matrix of ones x = one(1,3)
+                                  x = 
+                                      1  1  1
+3. rand(M,N) M*N matrix of uniformly x = rand(1,3)
+                                  x =
+>> clear
+>> figure
+>> close all
+>> b= [1 2 3 4; 5 6 7 8; 9 10 11 12]
+
+b =
+
+     1     2     3     4
+     5     6     7     8
+     9    10    11    12
+
+>> t=1:10
+
+t =
+
+     1     2     3     4     5     6     7     8     9    10
+
+>> t=[1:4;5:8;9;13]
+Error using vertcat
+Dimensions of arrays being concatenated are not consistent.
+ 
+>> t=[1:4;5:8;9:13]
+Error using vertcat
+Dimensions of arrays being concatenated are not consistent.
+ 
+>> k=2:-0.5:-1
+
+k =
+
+    2.0000    1.5000    1.0000    0.5000         0   -0.5000   -1.0000
+
+>> t = [1:4; 5:8; 9:12]
+
+
+t =
+
+     1     2     3     4
+     5     6     7     8
+     9    10    11    12
+
+>> k =t'
+
+k =
+
+     1     5     9
+     2     6    10
+     3     7    11
+     4     8    12
+
+>> t [1:2:9]
+Unrecognized function or variable 't'.
+ 
+>> t = [1:2:9]
+
+t =
+
+     1     3     5     7     9
+
+>>  x = zeros(1,3)
+
+x =
+
+     0     0     0
+
+>> a = [3 5 3;6 8 2;2 7 3]
+
+a =
+
+     3     5     3
+     6     8     2
+     2     7     3
+
+>> a(6)
+
+ans =
+
+     7
+
+>> a(3,2)
+
+ans =
+
+     7
+
+>> a(2,
+ a(2,
+     ↑
+Invalid expression. When calling a function or indexing a variable, use parentheses. Otherwise, check for mismatched delimiters.
+ 
+>> a(2,:)
+
+ans =
+
+     6     8     2
+
+>> a(1:2,2) 
+
+ans =
+
+     5
+     8
+
+>> x  =[1 2], y= [3 4]
+
+x =
+
+     1     2
+
+
+y =
+
+     3     4
+
+>> a=[x y]
+
+a =
+
+     1     2     3     4
+
+>> a=[x;y]
+
+a =
+
+     1     2
+     3     4
+
+>> it is saved using .m file means it is the script file
+#program to makwe a grpah of sinx 
+x= linspace(0,2*pi,100);
+y = sin(x);
+plot(x,y)
+#both programs to show figure 
+x= linspace(0,2*pi,100);
+y = sin(x);
+plot(x,y);
+xlabel('x');
+ylabel('sin(x');
+title ('sin function from 0 to 2*pi');
+grid on;
+S = imread('peppers.png');
+figure
+imshow(S)
