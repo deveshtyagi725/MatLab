@@ -1,1 +1,34 @@
+%understanding image basic : Image resize
+%image type conversion
+%Extraction of color band
+%creating a synthesic image 
+%pseudocolor image
+%step-1 Image Resizer
+img= imread('peppers.png');
+subplot(1,2,1);
+imshow(img);
+title('Original Image');
+impixelinfo;
+img_resize = imresize(img,[256,256]);
+subplot(1,2,2);
+imshow(img_resize);
+title('rezie image');
+%step-2 : image type conversion
+img_gray=rgb2gray(img);
+figure;
+imshow(img_gray);
+impixelinfo;
+ing_double = im2double(img_gray);
+disp('first five values in double grayscale image:');
+disp(ing_double(1,1:5));
+%step-3 : Extraction of color band
+Red = img(:,:,1);
+Green = img(:,:,2);
+Blue=img(:,:,3);
+% step-4 : create a synthetic image
+%Example : A red square in the centre of a black image
+Syn_img= zeros(256,256,3,'uint8');
+Syn_img(100:156,100:156,1)=255;
+imshow(Syn_img)
+
 
