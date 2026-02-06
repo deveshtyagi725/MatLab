@@ -1,0 +1,32 @@
+%% perform various Image Enhancement operations:
+%Image Negative
+%Log and Powe-law transformation
+%Histogram Equalization
+%contrast Stretching
+%plot histogram without imhist function
+
+%step 1 - image negative;
+clc;
+clear;
+close all;
+
+img1 = imread('clock.tiff');
+
+subplot(2,2,1);
+imshow(img1);
+title('Roll no - 20, Devesh Tyagi');
+
+img_neg = 255 - img1;
+
+subplot(2,2,2);
+imshow(img_neg);
+title('Negative Image');
+
+% Step-2: Log transformation
+img1_double = im2double(img1);
+
+img_log = log(1 + img1_double);
+
+subplot(2,2,3);
+imshow(img_log, []);
+title('Log Image');
