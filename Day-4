@@ -1,0 +1,21 @@
+%% Perform smoothing using linear filter(Average) and Order Statistics Filter(Min , Max and Median) of varying size
+
+clc;
+clear all;
+close all;
+
+
+img1 = imread('cameraman.tif')';
+figure(1);
+imshow(img1);
+title('Original Image');
+img_noise = imnoise(img1, 'salt & pepper', 0.03);
+figure(2);
+imshow(img_noise);
+title('Noised Image');
+
+ % it will generate a 3 x 3 matrix for average filter
+avg_kernel3 = fspecial('average', [5,5]);
+img_avg_out = imfilter(img1, avg_kernel3);
+figure(3);
+imshow(img_avg_out);
